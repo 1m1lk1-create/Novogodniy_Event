@@ -1,1 +1,0 @@
-# Novogodniy_Event
